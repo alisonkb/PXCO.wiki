@@ -1,7 +1,7 @@
 # General 
 * App 
-** Nav Bar 
-** Main Page 
+* Nav Bar 
+* Main Page 
 
 # Nav Bar 
 * Session Buttons Container && Session Buttons 
