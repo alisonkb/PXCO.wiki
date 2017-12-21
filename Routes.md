@@ -1,0 +1,22 @@
+## Frontend Routes
++ `/login`
++ `/signup`
++ `/feed` - homepage // image index
++ `/user/:userId` - user's profile
++ `/image/new` - post a new image
++ `/image/:imageId` - chirp show
++ `/image/:imageId/edit` - tentative route for applying filters to images
+
+## API Endpoints
+
+### `users`
++ `GET /api/users` - user show page
++ `POST /api/users` - user sign up 
+
+### `chirps`
++ `GET /api/images` - image index page
++ `GET /api/image/:imageId` - image show page
++ `POST /api/image/` - create image
++ `PATCH /api/image/:imageId` - tentative - image edit page
++ `DELETE /api/image/:imageId` - remove image
+
