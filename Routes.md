@@ -13,7 +13,7 @@
 + `GET /api/users` - user show page
 + `POST /api/users` - user sign up 
 
-### `chirps`
+### `images`
 + `GET /api/images` - image index page
 + `GET /api/image/:imageId` - image show page
 + `POST /api/image/` - create image
