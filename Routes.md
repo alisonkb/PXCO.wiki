@@ -4,7 +4,7 @@
 + `/feed` - homepage // image index
 + `/user/:userId` - user's profile
 + `/image/new` - post a new image
-+ `/image/:imageId` - chirp show
++ `/image/:imageId` - image show
 + `/image/:imageId/edit` - tentative route for applying filters to images
 
 ## API Endpoints
@@ -12,6 +12,10 @@
 ### `users`
 + `GET /api/users` - user show page
 + `POST /api/users` - user sign up 
+
+### 'session'
++ 'POST /api/session' - log in 
++ 'DELETE /api/delete' - log out
 
 ### `images`
 + `GET /api/images` - image index page
