@@ -42,8 +42,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username or password"],
-    image_upload: ["Image can\'t be uploaded"],
+    session: ["Incorrect username or password"],
+    images: ["Image can\'t be uploaded"],
   },
   session: {
     currentUser: {
